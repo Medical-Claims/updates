@@ -31,6 +31,5 @@ There's no server and no account with us. Your files stay on your Mac or in your
 
 ## Status
 
-In daily use by one family. It isn't currently for sale.
-
+In daily use by one family. It isn't currently for sale (yet). If you have complex claims, please contact me to request the app while in Beta. 
 More at [mymedclaims.com](https://mymedclaims.com).
