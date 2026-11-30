@@ -2,7 +2,9 @@
 
 A Mac app for people who file their own health insurance claims.
 
-It started with my parents. Their plan dropped their hospital system but agreed to keep paying as if it were in network, on one condition: every claim gets filed by hand. That meant a steady stream of bills, receipts, statements and insurer letters, and a lot of remembering what had been sent, what came back and what was still owed. Medical Claims keeps track of all of it so they don't have to.
+It started with my parents. Their plan dropped the hospital system they use but agreed to keep reimbursing them as if it were in network, on one condition: every claim gets filed by hand. That meant a steady stream of bills, receipts, statements and insurer letters, and a lot of remembering what had been sent, what came back and what was still owed. That's a lot to keep straight in your eighties. I built Medical Claims to keep track of all of it, so they can easily reconcile what they've paid with what the insurance has paid back and see at a glance what still needs doing.
+
+It's built to be safe for them, too: their records stay on their own Mac, anything with a Social Security, card or bank account number gets caught before an AI sees it, and nothing changes in the tracker without their OK.
 
 ## What it does
 
