@@ -16,7 +16,7 @@ It started with my parents. Their plan dropped their hospital system but agreed 
 
 ## Built to be easy to read
 
-The person filing is often the one who finds small text hardest. Text size is a choice on the first screen, View › Zoom changes it any time, and the whole app grows together, from headings to buttons. Wording is plain, every screen says what to do next, and Help explains each part in everyday terms, including how to get records from a patient portal like MyChart.
+Wording is plain, buttons intuitive, every screen says what to do next, and Help explains each part in everyday terms, including how to get records from a patient portal like MyChart. The person filing is often the one who finds small text hardest. Text size is a choice on the first screen, View › Zoom changes it any time, and the whole app grows together, from headings to buttons. 
 
 ## Privacy
 
