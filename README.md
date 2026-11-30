@@ -20,9 +20,16 @@ It's built to be safe for them, too: their records stay on their own Mac, anythi
 
 Wording is plain, buttons intuitive, every screen says what to do next, and Help explains each part in everyday terms, including how to get records from a patient portal like MyChart. The person filing is often the one who finds small text hardest. Text size is a choice on the first screen, View › Zoom changes it any time, and the whole app grows together, from headings to buttons. 
 
-## Privacy
+## Safety and privacy
 
 There's no server and no account with us. Your files stay on your Mac or in your own cloud storage, the tracker is yours, and the safety check runs on the Mac. The AI assistant only sees files you've cleared. Once a day the app checks a small public file for the newest version number, and nothing about you is sent with it.
+
+- **Sensitive numbers are caught first.** Before any file reaches the AI assistant, the Mac checks it on its own for Social Security, card and bank account numbers, and holds it back until they're covered up. Originals are never changed; the app covers numbers on a copy.
+- **Your records stay yours.** There's no server and no account with us. Files stay on your Mac or in your own cloud storage, and the tracker is your own Excel file or Google Sheet.
+- **You approve every change.** The assistant suggests; the app shows each suggested change to the tracker, and nothing is written until you approve it.
+- **Nothing is sent for you.** The app prepares claim packets, appeals and letters, but you decide what goes to the insurer and when.
+- **Mistakes can be undone.** The app backs up the tracker before any larger change, and removed rows are kept on their own tab with the reason.
+- **The update check is anonymous.** Once a day the app reads a small public file holding the newest version number, and nothing about you is sent with it.
 
 ## Under the hood
 
